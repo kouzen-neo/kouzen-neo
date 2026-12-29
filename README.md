@@ -20,6 +20,17 @@ Hi, I'm **Ardyan**, a developer from Indonesia. I build native Android and deskt
 
 ---
 
+  Contributions
+
+- [**NekoCurX**](https://github.com/AikoAii/NekoCurX/pull/3): install support for the Niri compositor
+- **Project-Orbit**: [native file pickers and clipboard import on Wayland](https://github.com/NotLeji/Project-Orbit/pull/16), and [94 MCP tools merged into 23](https://github.com/NotLeji/Project-Orbit/pull/22)
+- [**AIChat-Mobile**](https://github.com/KiyoEditz/AIChat-Mobile/pull/1): Android release and CI pipelines
+- [**Bubble-Android**](https://github.com/AprionoN-Officials/Bubble-Android/pull/1): Material You interface, themed icon and CI
+- [**Lumina**](https://github.com/lumina-tl/lumina/pull/4): Linux support with Wayland, X11, CUDA and AppImage
+- [**Marvel Super War localization**](https://github.com/sanixmon/marvel-super-war-localization/pull/2): native ARM64 hook engine in Rust
+
+---
+
   Skills
 
 <a href="https://skillicons.dev">
