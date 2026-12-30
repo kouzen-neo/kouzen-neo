@@ -8,6 +8,7 @@
 Hi, I'm **Ardyan**, a developer from Indonesia. I build native Android and desktop apps, mostly in Kotlin and Rust: manga translators, local AI, and Linux tools.
 
 <a href="https://ko-fi.com/kouzenakashi"><img src="https://ko-fi.com/img/githubbutton_sm.svg" height="36" alt="Support me on Ko-fi"></a>
+<a href="https://github.com/kouzen-neo/kouzen-neo/blob/main/images/qris.png"><img src="https://raw.githubusercontent.com/kouzen-neo/kouzen-neo/main/images/qris-button.png" height="36" alt="Support with QRIS (Indonesia)"></a>
 
 ---
 
