@@ -7,7 +7,7 @@
 
 Hi, I'm **Ardyan**, a developer from Indonesia. I build native Android and desktop apps, mostly in Kotlin and Rust: manga translators, local AI, and Linux tools.
 
-If you like my work, you can support it on [Ko-fi](https://ko-fi.com/kouzenakashi).
+<a href="https://ko-fi.com/kouzenakashi"><img src="https://ko-fi.com/img/githubbutton_sm.svg" height="36" alt="Support me on Ko-fi"></a>
 
 ---
 
