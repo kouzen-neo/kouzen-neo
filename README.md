@@ -22,6 +22,7 @@ Hi, I'm **Ardyan**, a developer from Indonesia. I build native Android and deskt
 
   Contributions
 
+- [**Tinydroid**](https://github.com/zhinea/tinydroid/pull/101): emoji and flags in colour on Linux
 - [**NekoCurX**](https://github.com/AikoAii/NekoCurX/pull/3): install support for the Niri compositor
 - **Project-Orbit**: [native file pickers and clipboard import on Wayland](https://github.com/NotLeji/Project-Orbit/pull/16), and [94 MCP tools merged into 23](https://github.com/NotLeji/Project-Orbit/pull/22)
 - [**AIChat-Mobile**](https://github.com/KiyoEditz/AIChat-Mobile/pull/1): Android release and CI pipelines
